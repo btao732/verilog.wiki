@@ -1,10 +1,10 @@
 There are multiple ways to describe a multiplexer.
-* use ? : as if-then
+##  use ? : as if-then
   > assign out = (sel == 2'b00) ? D0 : 
                ((sel == 2'b01) ? D1 : 
                ((sel == 2'b10) ? D2 : D3) );
 
-* use case statement
+##  use case statement
 >  case (sel) 
       2'b00 : r = D0;
       2'b01 : r = D1;
