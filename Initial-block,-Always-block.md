@@ -5,4 +5,4 @@ Syntax: initial begin ... end
 
 ### always block
 Syntax: always @(...) begin ... end
-* **cannot **drive wire type, only reg type or integer type
+* **cannot** drive wire type, only reg type or integer type
